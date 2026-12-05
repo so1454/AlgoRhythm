@@ -31,24 +31,29 @@ input = sys.stdin.readline
 
 def solve():
     # 입력 형식에 맞춰 구현하세요.
+    # 다트 판의 수 T 입력받기(1~50)
     T = int(input())
-
-for tc in range(1, T+1):
-    N = int(input())
-    score = input()
-
-    arr_cnt = [0] * 10
-
-    for sc in score:
-        arr_cnt[int(sc)] += 1
-
-    max_cnt = max(arr_cnt)
-
-    for idx in range(10):
-        if arr_cnt[idx] == max_cnt:
-            result = idx
-
-    print(f'#{tc} {result} {max_cnt}')
+    for tc in range(1, T+1):
+        # 던진 다트의 수 N 입력받기(5~100)
+        N=int(input())
+        # score 입력받기(0~9). 첫째자리가 0이 올 수 있기 때문에 문자열로 입력받기
+        score = input()
+        # count 배열로 인덱스마다 횟수 세기(0~9)
+        arr_cnt = [0] * 10
+        # count 배열 저장 확인
+        #print(arr_cnt)  # [0,0,0,0,0,0,0,0,0,0]
+        for sc in score:
+            arr_cnt[int(sc)] += 1
+        # max_cnt 변수 설정    
+        max_cnt = max(arr_cnt)
+        
+        # 카운팅 배열 arr_cnt에서 최댓값을 가지는 idx 반환하기
+        for idx in range(10):
+            # range(10)은 작은 인덱스부터 큰 인덱스로 탐색하기 때문에, 등장 횟수가 같더라도 가장 큰 점수가 마지막에 저장
+            if arr_cnt[idx] == max_cnt:
+                result = idx
+    
+        print(f'#{tc} {result} {max_cnt}')
 
 
 if __name__ == "__main__":
