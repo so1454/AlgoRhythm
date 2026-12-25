@@ -1,0 +1,32 @@
+T = int(input())  # 테스트 케이스 개수 먼저 받고
+
+for tc in range(1, T + 1):
+    # 8방향 잡아두기
+    dr = [-1, -1, -1, 0, 0, 1, 1, 1]
+    dc = [-1, 0, 1, -1, 1, -1, 0, 1]
+
+    N, M = map(int, input().split())
+    arr = [list(map(int, input().split())) for _ in range(N)]
+
+    answer = 0
+
+    for r in range(N):
+        for c in range(M):
+            lower = 0
+
+            # 8방향 다 둘러보기
+            for d in range(8):
+                nr = r + dr[d]
+                nc = c + dc[d]
+
+                # 범위 밖이면 이웃이 없는 거니까 패스
+                if 0 <= nr < N and 0 <= nc < M:
+                    # 이웃이 나보다 낮으면 +1
+                    if arr[nr][nc] < arr[r][c]:
+                        lower += 1
+
+            # 낮은 이웃이 4개 이상이면 후보지 인정
+            if lower >= 4:
+                answer += 1
+
+    print(f"#{tc} {answer}")
