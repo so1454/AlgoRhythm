@@ -1,6 +1,11 @@
 # SWEA 1486. 장훈이의 높은 선반
 import sys
-sys.stdin = open("input.txt", "r")
+from pathlib import Path
+
+# 현재 파이썬 파일이 있는 폴더에서 한 단계 위로 올라가
+# input.txt를 찾아 입력으로 사용합니다.
+input_path = Path(__file__).resolve().parent.parent / "input.txt"
+sys.stdin = input_path.open("r", encoding="utf-8")
 
 # 테스트 케이스의 개수를 읽습니다.
 T = int(input())
