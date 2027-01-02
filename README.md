@@ -2,6 +2,17 @@
 
 > **잘하는 사람들의 스터디보다는, 꾸준히 하는 사람들의 스터디.**
 
+## 2027년 1월 풀이 바로가기
+
+| 주차 | 필수 1 | 필수 2 | 선택 |
+| --- | --- | --- | --- |
+| 1주차 | [필수 1](2027-01/week01/problem01/solutions/) | [필수 2](2027-01/week01/problem02/solutions/) | [선택](2027-01/week01/optional/solutions/) |
+| 2주차 | [필수 1](2027-01/week02/problem01/solutions/) | [필수 2](2027-01/week02/problem02/solutions/) | [선택](2027-01/week02/optional/solutions/) |
+| 3주차 | [필수 1](2027-01/week03/problem01/solutions/) | [필수 2](2027-01/week03/problem02/solutions/) | [선택](2027-01/week03/optional/solutions/) |
+| 4주차 | [필수 1](2027-01/week04/problem01/solutions/) | [필수 2](2027-01/week04/problem02/solutions/) | [선택](2027-01/week04/optional/solutions/) |
+
+[2026년 12월 풀이 모아보기](2026-12/)
+
 ## 운영
 - 대상: IM 이상 / 총 4~5명 / Python만 사용
 - 주 2회 온라인, 회당 60~90분
@@ -20,7 +31,6 @@
 | 토요일 오전 | 필수 2번 독립 풀이 + 공유, 여유 시 선택 문제 |
 
 회당 예시: 체크인 5분 + 독립 풀이 40~60분 + 공유 15~25분.
-주간 분량과 모임별 배분은 첫 모임에서 최종 확인합니다.
 
 ## 4주 흐름
 1. Python 기초, 입출력·리스트·문자열·기초 구현
@@ -28,41 +38,23 @@
 3. 스택·큐, BFS·DFS 입문 (주제 초안)
 4. 복습·응용과 4주 회고 (주제 초안)
 
-## 폴더 구조
-```text
-algorithm-study/
-├── README.md
-├── RULES.md
-├── absence_report.txt
-├── templates/
-│   └── solution.py
-├── week01/
-│   ├── problem01/solutions/.gitkeep
-│   ├── problem02/solutions/.gitkeep
-│   └── optional/solutions/.gitkeep
-├── week02/  # week01과 같은 구조
-├── week03/  # week01과 같은 구조
-└── week04/  # week01과 같은 구조
-```
-
 ## 기록 방법
 1. 선정 담당이 Notion에 문제 링크·주제·난이도를 안내합니다.
-2. templates/solution.py를 복사해 해당 문제의 solutions/이름.py로 저장합니다.
+2. 위 표에서 해당 주차와 문제를 선택하고 [풀이 양식](templates/solution.py)을 복사해 이름.py로 저장합니다. 예시 경로는 `2027-01/week01/problem01/solutions/홍길동.py`입니다.
 3. 같은 이름의 파일이 있으면 이름_문제번호.py 등 다른 파일명을 사용합니다.
 4. 미해결이어도 시도 코드와 막힌 부분을 남깁니다.
 5. 불참 시 absence_report.txt를 복사해 해당 solutions/이름_absence.txt로 저장하고, 시도 코드와 함께 전날까지 제출합니다.
 6. GitHub에는 코드·TXT를, Notion에는 일정·문제·개인학습·출석·회고를 기록합니다.
 
 .gitkeep은 빈 폴더가 GitHub에 유지되도록 둔 파일입니다.
-저장소 생성이나 원격 업로드는 아직 하지 않은 기본 폴더입니다.
 
 ## 관련 문서
 - [세부 운영 규칙](RULES.md)
 - [Notion 운영계획·기록 템플릿](https://app.notion.com/p/424ccf4786e580b7b20de95f199fb9f9)
 
-## 시작 전 확인
+## 운영 확인 사항
 - [ ] 시작일·정확한 모임 시각·접속 도구
 - [ ] 최종 참여자·문제 선정 순서
-- [ ] 코드 업로드 기한·저장소 주소
+- [ ] 코드 업로드 기한
 - [ ] 대체 제출의 출석 인정 기준
 - [ ] 벌금 기준·금액·중복 부과·면제·정산 방식
